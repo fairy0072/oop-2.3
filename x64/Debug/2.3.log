@@ -1,0 +1,21 @@
+﻿  2.3.cpp
+  Money.cpp
+D:\Університет\ООП\Лаболаторна 2\2.3\2.3\Money.cpp(16,17): warning C4244: 'initializing': conversion from 'double' to '__int64', possible loss of data
+D:\Університет\ООП\Лаболаторна 2\2.3\2.3\Money.cpp(18,14): warning C4244: '=': conversion from '__int64' to 'unsigned int', possible loss of data
+D:\Університет\ООП\Лаболаторна 2\2.3\2.3\Money.cpp(19,14): warning C4244: '=': conversion from '__int64' to 'unsigned int', possible loss of data
+D:\Університет\ООП\Лаболаторна 2\2.3\2.3\Money.cpp(20,14): warning C4244: '=': conversion from '__int64' to 'unsigned int', possible loss of data
+D:\Університет\ООП\Лаболаторна 2\2.3\2.3\Money.cpp(21,13): warning C4244: '=': conversion from '__int64' to 'unsigned int', possible loss of data
+D:\Університет\ООП\Лаболаторна 2\2.3\2.3\Money.cpp(22,13): warning C4244: '=': conversion from '__int64' to 'unsigned int', possible loss of data
+D:\Університет\ООП\Лаболаторна 2\2.3\2.3\Money.cpp(23,13): warning C4244: '=': conversion from '__int64' to 'unsigned int', possible loss of data
+D:\Університет\ООП\Лаболаторна 2\2.3\2.3\Money.cpp(24,12): warning C4244: '=': conversion from '__int64' to 'unsigned int', possible loss of data
+D:\Університет\ООП\Лаболаторна 2\2.3\2.3\Money.cpp(25,12): warning C4244: '=': conversion from '__int64' to 'unsigned int', possible loss of data
+D:\Університет\ООП\Лаболаторна 2\2.3\2.3\Money.cpp(26,12): warning C4244: '=': conversion from '__int64' to 'unsigned int', possible loss of data
+D:\Університет\ООП\Лаболаторна 2\2.3\2.3\Money.cpp(27,13): warning C4244: '=': conversion from '__int64' to 'unsigned int', possible loss of data
+D:\Університет\ООП\Лаболаторна 2\2.3\2.3\Money.cpp(28,13): warning C4244: '=': conversion from '__int64' to 'unsigned int', possible loss of data
+D:\Університет\ООП\Лаболаторна 2\2.3\2.3\Money.cpp(29,13): warning C4244: '=': conversion from '__int64' to 'unsigned int', possible loss of data
+D:\Університет\ООП\Лаболаторна 2\2.3\2.3\Money.cpp(30,12): warning C4244: '=': conversion from '__int64' to 'unsigned int', possible loss of data
+D:\Університет\ООП\Лаболаторна 2\2.3\2.3\Money.cpp(31,12): warning C4244: '=': conversion from '__int64' to 'unsigned int', possible loss of data
+D:\Університет\ООП\Лаболаторна 2\2.3\2.3\Money.cpp(32,10): warning C4244: '=': conversion from '__int64' to 'unsigned int', possible loss of data
+D:\Університет\ООП\Лаболаторна 2\2.3\2.3\Money.cpp(61,17): warning C4244: 'initializing': conversion from 'double' to '__int64', possible loss of data
+  Generating Code...
+  2.3.vcxproj -> D:\Університет\ООП\Лаболаторна 2\2.3\x64\Debug\2.3.exe
